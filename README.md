@@ -11,7 +11,7 @@ Check out the live website here:
 
 ---
 
-## 🛠️ Built With
+## Built With
 
 * **HTML5** - Structure and markup
 * **CSS3** - Custom styling (Dark Theme)

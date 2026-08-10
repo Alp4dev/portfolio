@@ -1,13 +1,13 @@
-# 🌐 Personal Portfolio - Alp4Glitch
+# Personal Portfolio - Alp4Glitch
 
 Welcome to my personal portfolio repository! This site showcases my projects, skills, and contact information as a developer passionate about building Discord bots and web applications.
 
 ---
 
-## 🚀 Live Demo
+## Live Demo
 
 Check out the live website here:  
-👉 [https://Alp4dev.github.io/portfolio/](https://Alp4dev.github.io/portfolio/)
+[https://Alp4dev.github.io/portfolio/](https://Alp4dev.github.io/portfolio/)
 
 ---
 
@@ -19,7 +19,7 @@ Check out the live website here:
 
 ---
 
-## 📌 Featured Projects
+## Featured Projects
 
 This portfolio highlights my custom Discord bots created with Python:
 * **NoteBot** - Grade tracker and calculator.
@@ -30,7 +30,7 @@ This portfolio highlights my custom Discord bots created with Python:
 
 ---
 
-## 📬 Contact Me
+## Contact Me
 
 * **GitHub:** [@Alp4dev](https://github.com/Alp4dev)
 * **Discord:** Alp4dev_

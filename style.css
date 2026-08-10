@@ -1,0 +1,49 @@
+/* Style général */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0d1117; /* Fond sombre moderne */
+    color: #c9d1d9;           /* Texte clair */
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    line-height: 1.6;
+}
+
+/* Titres */
+h1 {
+    color: #58a6ff; /* Bleu style GitHub */
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+}
+
+h2 {
+    color: #f0f6fc;
+    border-bottom: 2px solid #21262d;
+    padding-bottom: 8px;
+    margin-top: 30px;
+}
+
+/* Séparateurs et liens */
+hr {
+    border: none;
+    border-top: 1px solid #21262d;
+    margin: 30px 0;
+}
+
+a {
+    color: #58a6ff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Listes */
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+}

@@ -19,17 +19,6 @@ Check out the live website here:
 
 ---
 
-## Featured Projects
-
-This portfolio highlights my custom Discord bots created with Python:
-* **NoteBot** - Grade tracker and calculator.
-* **ChapitreBot** - Manga and book chapter tracker.
-* **BudgetBot** - Personal finance and expense manager.
-* **TachesBot** - To-do list and daily task manager.
-* **MeteoBot** - Real-time weather updates and outfit recommendations.
-
----
-
 ## Contact Me
 
 * **GitHub:** [@Alp4dev](https://github.com/Alp4dev)
